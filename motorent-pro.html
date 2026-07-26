@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MotoRent Pro">
+<meta name="description" content="Gestión de flota de motos, rentas y mantenimiento">
+<title>MotoRent Pro</title>
+<link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIk1vdG9SZW50IFBybyIsCiAgInNob3J0X25hbWUiOiAiTW90b1JlbnQiLAogICJzdGFydF91cmwiOiAiLiIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiIzAwMDAwMCIsCiAgInRoZW1lX2NvbG9yIjogIiMwMDAwMDAiLAogICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2UvanBlZztiYXNlNjQsLzlqLzRBQVFTa1pKUmdBQkFRQUFBUUFCQUFELzJ3QkRBQTBKQ2dzS0NBMExDZ3NPRGcwUEV5QVZFeElTRXljY0hoY2dMaWt4TUM0cExTd3pPa28rTXpaR055d3RRRmRCUmt4T1VsTlNNajVhWVZwUVlFcFJVay8vMndCREFRNE9EaE1SRXlZVkZTWlBOUzAxVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwLy93QUFSQ0FCNEFIZ0RBU0lBQWhFQkF4RUIvOFFBR3dBQkFRQURBUUVCQUFBQUFBQUFBQUFBQUFZREJBVUhBZ0gveEFCQkVBQUJBd01DQWdRS0J3WUhBUUFBQUFBQkFBSURCQVVSQmlFU01VRlJZYkVIRXhRaU5uTjBrYkx3SXpJMFFsS0JvUlUxWW5IUjRTUXpOMU55b3NIQy84UUFHZ0VCQUFJREFRQUFBQUFBQUFBQUFBQUFBQUVEQWdRRkJ2L0VBQzRSQUFJQ0FRSUVBd1lIQUFBQUFBQUFBQUFCQWhFRElURUVFa0ZSTTNIQkV5S0JzZEh3QlJReVlaR2g4Zi9hQUF3REFRQUNFUU1SQUQ4QXZrUkY0WTJ3aUlnQ0lpaXdFUkZJQ0lpQUlpSUFpSWdDSWlBSWlJQWlJZ0NJaUFJaUlBdWJxT29scE5QVjlSVHZMSllvWE9ZNGRCQzZTNUdyUFJXNSt6UDdsWmhWNUlwOTBROWlGdUVqOVZXZzNhMVN5eFhPbWFCV1VzY2hIR0I5OW96ODh1amViczhWMHZGY0tPbHVEbVRPQkxSTFVPYnhkZzdWcjJpdnJiUldSM0tqNG0rTGR3azQ4MTJmdW4rWUg2THYzNmdncnFSdXFkUFpqWnhBMVVMRDUxUEp6NGhqb3ovQUYvbDZaUjlpL1o5SHMrejdQMC9nbzMxUDJiVFdvYWVReHkzZW1qZU9iWFYvQ2ZjVnk2aUcrVTk4Rm5mWFRlVkdSa1l4VU80Y3V4amZQYUZTTkZQcjJ6NFBpNHIvUnM1N0FUdCtmY2V3clJ1ZzRmQ3BBRHRpcnBzKzVpcnhaWk51TTY1a25hcnRWZkJocnNmSXNPcE9QZ2Jlb0MvUER3aTQ3NTZ1YTBiM1RhZ3NSamJYM09WcjVOMnNaVnVjN0hXUm5ZS2liUlVXajJUWG02c1pOYzU1SG1rcHNnOEc1ODQvd0JlamtOMXlyRGFLalU5d252ZDltTGFDTWw4MHJqd2grUHVqcUFIdUd5aUdiZkpLdVJkYTNmWkJyb2JXbEthdWxwMzN5K1hTc2l0VlA1d0RwMy9BRXhIUU4rV2ZlZGxYYU92ODJvSDNHcGUzZ2haSzFzTWY0VzRQUHRQU3ZQdFUzK1cvd0Eva3R2aWN5MjBqU1k0bU53TURiakk2T3pxVlQ0Si93QjMzRDFyUGhLMStNd3Q0SlpjaXA2VXV5djU5ektMMXBGOGlJdUVYQkVSQUVSRUFYSTFaNkxYUDJaL2N1dXVScXowVnVmc3orNVdZZkZqNW9oN0VEb2R0dGZwNjlNdkdCU09mQzE3c2ZVSkpBZDJZSkc2MG1tdTBOcUZ6SkFLaWluYmh3KzVVUkg5TS9QSXJGWnpqUXVvZitkUDhTeTJLNlUxMHR3MDdmSk9HSW4vQUFkVWVjRCtnSCtFL1BaNktVWHo1SlBXTjAxOEZxaWpzWkxoYnYyUmRLQytXQ1p4dDFUSzB4UGJ6aUpPN0hmcU4rMExMZXY5Vm1lMlFkekZyMnF0bTB2YzU3TmZZREpRU3VIam96dUIxU045d1A4QWNMTmRwWTZqd293U3d2YkpHK3FwM05jMDVEZ1F6Y0tGemMrdXE1WFQ3clN2ai9vNkcxTFpLclUrdWJpYXVWN2FLa21MWkpDZnF0SEpqZm5ibXRiVTE3TjNtZzA3cDJMRkRHNFJzWkVQODV3LytSL2NyYzFycU9OOGt0anNUUUd5eWsxTWtRM2xlVHUwZGUvUHI1Y2xvbVNMUmxBWW95eVMvd0JTenozY3hTTVBRUDRqODl1R0pTYWhPUzFyM1krcis5UE1sbldiYmJkWnRMWG0zUlBiUGMyVW9mVnl0M0RTVHN3SHNXeDRKL3NGeDlhejRTcGZUYjNQc2VwWFBjWE9kU3RKSk9TVHhLbjhFLzJDNCt0WjNGVjhWQnd3WlUzYnRlaE1kMFg2SWk0SmNFUkVBUkVRQmNqVm5vcmMvWm45eTY2NUdyZlJXNSt6UDdsWmg4V1Btdm1ROWp5NjFlZ3Qvd0RXMC94RlRTbzdYNkQzMzExUDhSVTR2WFlmMVQ4L1JHcytoV1crcWkxUGJvN1BjWkdzdVVBeFExTHo5Y2Y3VGozSDVNMUxGVTBWVzZLVnI0YWlGMkNPVG1rTEMwbHJnV2tnamNFS3RodjlKVlVyTGpYVUw2aTlValF5S1RoekhMK0Y4bldXL3J0K1dEVXNMOXhYRjlPeitqL29uYytLWnNXazZKdFpVTWErOTFETTA4VGhueVZoKys0ZmlQUU9oUzhzc2s4cjVabnVmSThsem5PT1NTZWtyNnFxaWFycVpLaXBrZEpMSTdpZTl4M0pXSlc0OGZMY3BhdC9kZVJEWlM2WS9jV292WTIvRXFyd1QvWUxqNjFuY1ZLYVovY3VvZll4OFNxdkJQOEFZcmo2MW5jVnplUDhMTDVyME00Ym92MFJGNTB2Q0lpQUlpSURpNnNxN3BSMlYwdGxoZExWZU1hTU5qNHlHOUo0ZW5vOTZtV1g2NTNMVE42cGIxREhCVU1wUzZNQmhZNTQrOWtjdHR2ZXFUVU9uUmZaWUhTMWI0V1FBOExXTTN5ZVp6bnNDNDlWb2NSVytmeVd1cXA1eEZJSW9wSEFNTG5Od2ZuSzZYRHo0ZFkwcHRjMTN0NmxjazdKUFRWdnFycHBPOVVsREY0MmQwc0JEZUlET0NTZWEwYWpSbW9hYW5rbm10eGJIRTB2ZThheERnQVpKNXI5c3VsYnBkVFdOZ2ZIVHZwSEJzckpuT2FjNzdZQTdGdDZKZTUvN2JZOXppRGE1dVova3V4T2NvT2NzY2s5VTJxN3BMZS9RcnE2czZta05OV3lub0k3MXFPU0ZrY204RVU3dzFwSDRpRHp6MEJXVE5VNmJpWUk0N25TTWFOZzFwd0I3Z3ZITHZYVkZkWHZrcUNRV2ZSc1owUnRHd2FCMFl3dElBa0VqT0J6VldYOE8vTVBueXpma3RrRk90ajE2NzJyVG1xNEhpaHFxUHk3R1dTd3VIRm4rSURjaGViVSttN3hWVkZUQlQwTWtqNlovaTVRQ1BOZCtaWExhNXpIQnpDUTRISUlPQ0ZXelZGUlVhSnJLbXFjNTAwczFPSFBkemVBSEFFOVp3Qjdsbmp3NU9Ganl4bGFkVmZUVU5xUmx0bGp1ZHBzTitrdU5JK0JzbElHdExpTnp4ZGhXZlJGZlUyL1RsM21vWTJTMVprakVVYmdTSEhCenk2aGtyZzAybTYycTA1TmUyVHdpbmk0dUpoYzdpT01kbU9sVTJqZEl2cnJPYWl2a3FhUVBlWFFlTElCYzB0d1NRUWRpcTg4c2F4emVTU2VxdlR0V201S3U5RHVhUXVHcGEyNDFJdmtEbzZjUmd4a3doZzRzOUI2ZHM5YXJsTDJ6UmROYTdsRFhVMVpNWklqeWthMDVCR0NQY3FoY1RpcFk1VHZIdCt5b3RqZGFoRVJheGtFUkVBUkVRR0VVc0xaWnBtUnRiTE1BSkhnYnV4bkdldkdWNDRJNjNSdDhtZ3I2WVN3enhPaGtBSkFsaWR6TFhkQjdsN1N1ZmVyUFIzdWdkU1ZzZkUzbXg0K3N3OVlLM09FNHBZWk5UVnhsdVlTamV4SU4wL1lMeFN3M0owTlE3eW1NT2MrR1FOUEVOamtIYk8yU3VuUTJTeVcya3FLSnB4NDRjTXJjZU00dk9EY09KRys3aHl4enoycUlxcWU3Nkh1aFljUzBzdWVFa2VaS01ZL0p3K2NoVUIxZHArWjNqM1NWa1QzNGM5bmlRN0R1Tmp6ZzU1ZVpqODF2NWNXV1NYSkp5ZzlxTUUxMU0wZWk3Q0h0SWlxSnkvRG1rVC9BRVphVHo1Wi9MOVZPNnF1OFZWSkpaTFRUaDBZbmEwdVlNOFpZT0JqV0FkSGZsTHpxQ292VTBkcHNNTXdwemhqQVI5SkpnY2oxRG4vQU9xMTBobytDeHhOcWFvTm11RGh1N21JdXh2OVZsS2I0ZExKbmJjdWkrb3E5RVo5SjJKOURwZGx2dWtUSG1SeGZKRWR3TWtIQjYrU28rWEpFWEZ5WkpaSk9VdXVwYWxRUkVXQklSRVFCRVJBRVJFQVJFUUdyY3JmUzNTaWtwSzJJU1F2NWc4d2VzSG9LOGx2R2g3cFJYZU9rbzRuVk1NN3NReWdiRHNkMUVlNWV5SXR2aHVNeWNOZkxxbjBNWlJVaWYwcnBhazA5VGNXMDFZOGZTVFkvd0NyZW9kNm9FUmErVEpMSkp5bTdiSlNyWUlpTEFrSWlJQWlJZ0NJaUFJaUlBaUlnQ0lpQUlpSUFpSWdDSWlBSWlJRC85az0iLAogICAgICAic2l6ZXMiOiAiMTIweDEyMCIsCiAgICAgICJ0eXBlIjogImltYWdlL2pwZWciCiAgICB9LAogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2UvanBlZztiYXNlNjQsLzlqLzRBQVFTa1pKUmdBQkFRQUFBUUFCQUFELzJ3QkRBQTBKQ2dzS0NBMExDZ3NPRGcwUEV5QVZFeElTRXljY0hoY2dMaWt4TUM0cExTd3pPa28rTXpaR055d3RRRmRCUmt4T1VsTlNNajVhWVZwUVlFcFJVay8vMndCREFRNE9EaE1SRXlZVkZTWlBOUzAxVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwLy93QUFSQ0FCNEFIZ0RBU0lBQWhFQkF4RUIvOFFBR3dBQkFRQURBUUVCQUFBQUFBQUFBQUFBQUFZREJBVUhBZ0gveEFCQkVBQUJBd01DQWdRS0J3WUhBUUFBQUFBQkFBSURCQVVSQmlFU01VRlJZYkVIRXhRaU5uTjBrYkx3SXpJMFFsS0JvUlUxWW5IUjRTUXpOMU55b3NIQy84UUFHZ0VCQUFJREFRQUFBQUFBQUFBQUFBQUFBQUVEQWdRRkJ2L0VBQzRSQUFJQ0FRSUVBd1lIQUFBQUFBQUFBQUFCQWhFRElURUVFa0ZSTTNIQkV5S0JzZEh3QlJReVlaR2g4Zi9hQUF3REFRQUNFUU1SQUQ4QXZrUkY0WTJ3aUlnQ0lpaXdFUkZJQ0lpQUlpSUFpSWdDSWlBSWlJQWlJZ0NJaUFJaUlBdWJxT29scE5QVjlSVHZMSllvWE9ZNGRCQzZTNUdyUFJXNSt6UDdsWmhWNUlwOTBROWlGdUVqOVZXZzNhMVN5eFhPbWFCV1VzY2hIR0I5OW96ODh1amViczhWMHZGY0tPbHVEbVRPQkxSTFVPYnhkZzdWcjJpdnJiUldSM0tqNG0rTGR3azQ4MTJmdW4rWUg2THYzNmdncnFSdXFkUFpqWnhBMVVMRDUxUEp6NGhqb3ovQUYvbDZaUjlpL1o5SHMrejdQMC9nbzMxUDJiVFdvYWVReHkzZW1qZU9iWFYvQ2ZjVnk2aUcrVTk4Rm5mWFRlVkdSa1l4VU80Y3V4amZQYUZTTkZQcjJ6NFBpNHIvUnM1N0FUdCtmY2V3clJ1ZzRmQ3BBRHRpcnBzKzVpcnhaWk51TTY1a25hcnRWZkJocnNmSXNPcE9QZ2Jlb0MvUER3aTQ3NTZ1YTBiM1RhZ3NSamJYM09WcjVOMnNaVnVjN0hXUm5ZS2liUlVXajJUWG02c1pOYzU1SG1rcHNnOEc1ODQvd0JlamtOMXlyRGFLalU5d252ZDltTGFDTWw4MHJqd2grUHVqcUFIdUd5aUdiZkpLdVJkYTNmWkJyb2JXbEthdWxwMzN5K1hTc2l0VlA1d0RwMy9BRXhIUU4rV2ZlZGxYYU92ODJvSDNHcGUzZ2haSzFzTWY0VzRQUHRQU3ZQdFUzK1cvd0Eva3R2aWN5MjBqU1k0bU53TURiakk2T3pxVlQ0Si93QjMzRDFyUGhLMStNd3Q0SlpjaXA2VXV5djU5ektMMXBGOGlJdUVYQkVSQUVSRUFYSTFaNkxYUDJaL2N1dXVScXowVnVmc3orNVdZZkZqNW9oN0VEb2R0dGZwNjlNdkdCU09mQzE3c2ZVSkpBZDJZSkc2MG1tdTBOcUZ6SkFLaWluYmh3KzVVUkg5TS9QSXJGWnpqUXVvZitkUDhTeTJLNlUxMHR3MDdmSk9HSW4vQUFkVWVjRCtnSCtFL1BaNktVWHo1SlBXTjAxOEZxaWpzWkxoYnYyUmRLQytXQ1p4dDFUSzB4UGJ6aUpPN0hmcU4rMExMZXY5Vm1lMlFkekZyMnF0bTB2YzU3TmZZREpRU3VIam96dUIxU045d1A4QWNMTmRwWTZqd293U3d2YkpHK3FwM05jMDVEZ1F6Y0tGemMrdXE1WFQ3clN2ai9vNkcxTFpLclUrdWJpYXVWN2FLa21MWkpDZnF0SEpqZm5ibXRiVTE3TjNtZzA3cDJMRkRHNFJzWkVQODV3LytSL2NyYzFycU9OOGt0anNUUUd5eWsxTWtRM2xlVHUwZGUvUHI1Y2xvbVNMUmxBWW95eVMvd0JTenozY3hTTVBRUDRqODl1R0pTYWhPUzFyM1krcis5UE1sbldiYmJkWnRMWG0zUlBiUGMyVW9mVnl0M0RTVHN3SHNXeDRKL3NGeDlhejRTcGZUYjNQc2VwWFBjWE9kU3RKSk9TVHhLbjhFLzJDNCt0WjNGVjhWQnd3WlUzYnRlaE1kMFg2SWk0SmNFUkVBUkVRQmNqVm5vcmMvWm45eTY2NUdyZlJXNSt6UDdsWmg4V1Btdm1ROWp5NjFlZ3Qvd0RXMC94RlRTbzdYNkQzMzExUDhSVTR2WFlmMVQ4L1JHcytoV1crcWkxUGJvN1BjWkdzdVVBeFExTHo5Y2Y3VGozSDVNMUxGVTBWVzZLVnI0YWlGMkNPVG1rTEMwbHJnV2tnamNFS3RodjlKVlVyTGpYVUw2aTlValF5S1RoekhMK0Y4bldXL3J0K1dEVXNMOXhYRjlPeitqL29uYytLWnNXazZKdFpVTWErOTFETTA4VGhueVZoKys0ZmlQUU9oUzhzc2s4cjVabnVmSThsem5PT1NTZWtyNnFxaWFycVpLaXBrZEpMSTdpZTl4M0pXSlc0OGZMY3BhdC9kZVJEWlM2WS9jV292WTIvRXFyd1QvWUxqNjFuY1ZLYVovY3VvZll4OFNxdkJQOEFZcmo2MW5jVnplUDhMTDVyME00Ym92MFJGNTB2Q0lpQUlpSURpNnNxN3BSMlYwdGxoZExWZU1hTU5qNHlHOUo0ZW5vOTZtV1g2NTNMVE42cGIxREhCVU1wUzZNQmhZNTQrOWtjdHR2ZXFUVU9uUmZaWUhTMWI0V1FBOExXTTN5ZVp6bnNDNDlWb2NSVytmeVd1cXA1eEZJSW9wSEFNTG5Od2ZuSzZYRHo0ZFkwcHRjMTN0NmxjazdKUFRWdnFycHBPOVVsREY0MmQwc0JEZUlET0NTZWEwYWpSbW9hYW5rbm10eGJIRTB2ZThheERnQVpKNXI5c3VsYnBkVFdOZ2ZIVHZwSEJzckpuT2FjNzdZQTdGdDZKZTUvN2JZOXppRGE1dVova3V4T2NvT2NzY2s5VTJxN3BMZS9RcnE2czZta05OV3lub0k3MXFPU0ZrY204RVU3dzFwSDRpRHp6MEJXVE5VNmJpWUk0N25TTWFOZzFwd0I3Z3ZITHZYVkZkWHZrcUNRV2ZSc1owUnRHd2FCMFl3dElBa0VqT0J6VldYOE8vTVBueXpma3RrRk90ajE2NzJyVG1xNEhpaHFxUHk3R1dTd3VIRm4rSURjaGViVSttN3hWVkZUQlQwTWtqNlovaTVRQ1BOZCtaWExhNXpIQnpDUTRISUlPQ0ZXelZGUlVhSnJLbXFjNTAwczFPSFBkemVBSEFFOVp3Qjdsbmp3NU9Ganl4bGFkVmZUVU5xUmx0bGp1ZHBzTitrdU5JK0JzbElHdExpTnp4ZGhXZlJGZlUyL1RsM21vWTJTMVprakVVYmdTSEhCenk2aGtyZzAybTYycTA1TmUyVHdpbmk0dUpoYzdpT01kbU9sVTJqZEl2cnJPYWl2a3FhUVBlWFFlTElCYzB0d1NRUWRpcTg4c2F4emVTU2VxdlR0V201S3U5RHVhUXVHcGEyNDFJdmtEbzZjUmd4a3doZzRzOUI2ZHM5YXJsTDJ6UmROYTdsRFhVMVpNWklqeWthMDVCR0NQY3FoY1RpcFk1VHZIdCt5b3RqZGFoRVJheGtFUkVBUkVRR0VVc0xaWnBtUnRiTE1BSkhnYnV4bkdldkdWNDRJNjNSdDhtZ3I2WVN3enhPaGtBSkFsaWR6TFhkQjdsN1N1ZmVyUFIzdWdkU1ZzZkUzbXg0K3N3OVlLM09FNHBZWk5UVnhsdVlTamV4SU4wL1lMeFN3M0owTlE3eW1NT2MrR1FOUEVOamtIYk8yU3VuUTJTeVcya3FLSnB4NDRjTXJjZU00dk9EY09KRys3aHl4enoycUlxcWU3Nkh1aFljUzBzdWVFa2VaS01ZL0p3K2NoVUIxZHArWjNqM1NWa1QzNGM5bmlRN0R1Tmp6ZzU1ZVpqODF2NWNXV1NYSkp5ZzlxTUUxMU0wZWk3Q0h0SWlxSnkvRG1rVC9BRVphVHo1Wi9MOVZPNnF1OFZWSkpaTFRUaDBZbmEwdVlNOFpZT0JqV0FkSGZsTHpxQ292VTBkcHNNTXdwemhqQVI5SkpnY2oxRG4vQU9xMTBobytDeHhOcWFvTm11RGh1N21JdXh2OVZsS2I0ZExKbmJjdWkrb3E5RVo5SjJKOURwZGx2dWtUSG1SeGZKRWR3TWtIQjYrU28rWEpFWEZ5WkpaSk9VdXVwYWxRUkVXQklSRVFCRVJBRVJFQVJFUUdyY3JmUzNTaWtwSzJJU1F2NWc4d2VzSG9LOGx2R2g3cFJYZU9rbzRuVk1NN3NReWdiRHNkMUVlNWV5SXR2aHVNeWNOZkxxbjBNWlJVaWYwcnBhazA5VGNXMDFZOGZTVFkvd0NyZW9kNm9FUmErVEpMSkp5bTdiSlNyWUlpTEFrSWlJQWlJZ0NJaUFJaUlBaUlnQ0lpQUlpSUFpSWdDSWlBSWlJRC85az0iLAogICAgICAic2l6ZXMiOiAiMTkyeDE5MiIsCiAgICAgICJ0eXBlIjogImltYWdlL2pwZWciCiAgICB9LAogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2UvanBlZztiYXNlNjQsLzlqLzRBQVFTa1pKUmdBQkFRQUFBUUFCQUFELzJ3QkRBQTBKQ2dzS0NBMExDZ3NPRGcwUEV5QVZFeElTRXljY0hoY2dMaWt4TUM0cExTd3pPa28rTXpaR055d3RRRmRCUmt4T1VsTlNNajVhWVZwUVlFcFJVay8vMndCREFRNE9EaE1SRXlZVkZTWlBOUzAxVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwOVBUMDlQVDA5UFQwLy93QUFSQ0FCNEFIZ0RBU0lBQWhFQkF4RUIvOFFBR3dBQkFRQURBUUVCQUFBQUFBQUFBQUFBQUFZREJBVUhBZ0gveEFCQkVBQUJBd01DQWdRS0J3WUhBUUFBQUFBQkFBSURCQVVSQmlFU01VRlJZYkVIRXhRaU5uTjBrYkx3SXpJMFFsS0JvUlUxWW5IUjRTUXpOMU55b3NIQy84UUFHZ0VCQUFJREFRQUFBQUFBQUFBQUFBQUFBQUVEQWdRRkJ2L0VBQzRSQUFJQ0FRSUVBd1lIQUFBQUFBQUFBQUFCQWhFRElURUVFa0ZSTTNIQkV5S0JzZEh3QlJReVlaR2g4Zi9hQUF3REFRQUNFUU1SQUQ4QXZrUkY0WTJ3aUlnQ0lpaXdFUkZJQ0lpQUlpSUFpSWdDSWlBSWlJQWlJZ0NJaUFJaUlBdWJxT29scE5QVjlSVHZMSllvWE9ZNGRCQzZTNUdyUFJXNSt6UDdsWmhWNUlwOTBROWlGdUVqOVZXZzNhMVN5eFhPbWFCV1VzY2hIR0I5OW96ODh1amViczhWMHZGY0tPbHVEbVRPQkxSTFVPYnhkZzdWcjJpdnJiUldSM0tqNG0rTGR3azQ4MTJmdW4rWUg2THYzNmdncnFSdXFkUFpqWnhBMVVMRDUxUEp6NGhqb3ovQUYvbDZaUjlpL1o5SHMrejdQMC9nbzMxUDJiVFdvYWVReHkzZW1qZU9iWFYvQ2ZjVnk2aUcrVTk4Rm5mWFRlVkdSa1l4VU80Y3V4amZQYUZTTkZQcjJ6NFBpNHIvUnM1N0FUdCtmY2V3clJ1ZzRmQ3BBRHRpcnBzKzVpcnhaWk51TTY1a25hcnRWZkJocnNmSXNPcE9QZ2Jlb0MvUER3aTQ3NTZ1YTBiM1RhZ3NSamJYM09WcjVOMnNaVnVjN0hXUm5ZS2liUlVXajJUWG02c1pOYzU1SG1rcHNnOEc1ODQvd0JlamtOMXlyRGFLalU5d252ZDltTGFDTWw4MHJqd2grUHVqcUFIdUd5aUdiZkpLdVJkYTNmWkJyb2JXbEthdWxwMzN5K1hTc2l0VlA1d0RwMy9BRXhIUU4rV2ZlZGxYYU92ODJvSDNHcGUzZ2haSzFzTWY0VzRQUHRQU3ZQdFUzK1cvd0Eva3R2aWN5MjBqU1k0bU53TURiakk2T3pxVlQ0Si93QjMzRDFyUGhLMStNd3Q0SlpjaXA2VXV5djU5ektMMXBGOGlJdUVYQkVSQUVSRUFYSTFaNkxYUDJaL2N1dXVScXowVnVmc3orNVdZZkZqNW9oN0VEb2R0dGZwNjlNdkdCU09mQzE3c2ZVSkpBZDJZSkc2MG1tdTBOcUZ6SkFLaWluYmh3KzVVUkg5TS9QSXJGWnpqUXVvZitkUDhTeTJLNlUxMHR3MDdmSk9HSW4vQUFkVWVjRCtnSCtFL1BaNktVWHo1SlBXTjAxOEZxaWpzWkxoYnYyUmRLQytXQ1p4dDFUSzB4UGJ6aUpPN0hmcU4rMExMZXY5Vm1lMlFkekZyMnF0bTB2YzU3TmZZREpRU3VIam96dUIxU045d1A4QWNMTmRwWTZqd293U3d2YkpHK3FwM05jMDVEZ1F6Y0tGemMrdXE1WFQ3clN2ai9vNkcxTFpLclUrdWJpYXVWN2FLa21MWkpDZnF0SEpqZm5ibXRiVTE3TjNtZzA3cDJMRkRHNFJzWkVQODV3LytSL2NyYzFycU9OOGt0anNUUUd5eWsxTWtRM2xlVHUwZGUvUHI1Y2xvbVNMUmxBWW95eVMvd0JTenozY3hTTVBRUDRqODl1R0pTYWhPUzFyM1krcis5UE1sbldiYmJkWnRMWG0zUlBiUGMyVW9mVnl0M0RTVHN3SHNXeDRKL3NGeDlhejRTcGZUYjNQc2VwWFBjWE9kU3RKSk9TVHhLbjhFLzJDNCt0WjNGVjhWQnd3WlUzYnRlaE1kMFg2SWk0SmNFUkVBUkVRQmNqVm5vcmMvWm45eTY2NUdyZlJXNSt6UDdsWmg4V1Btdm1ROWp5NjFlZ3Qvd0RXMC94RlRTbzdYNkQzMzExUDhSVTR2WFlmMVQ4L1JHcytoV1crcWkxUGJvN1BjWkdzdVVBeFExTHo5Y2Y3VGozSDVNMUxGVTBWVzZLVnI0YWlGMkNPVG1rTEMwbHJnV2tnamNFS3RodjlKVlVyTGpYVUw2aTlValF5S1RoekhMK0Y4bldXL3J0K1dEVXNMOXhYRjlPeitqL29uYytLWnNXazZKdFpVTWErOTFETTA4VGhueVZoKys0ZmlQUU9oUzhzc2s4cjVabnVmSThsem5PT1NTZWtyNnFxaWFycVpLaXBrZEpMSTdpZTl4M0pXSlc0OGZMY3BhdC9kZVJEWlM2WS9jV292WTIvRXFyd1QvWUxqNjFuY1ZLYVovY3VvZll4OFNxdkJQOEFZcmo2MW5jVnplUDhMTDVyME00Ym92MFJGNTB2Q0lpQUlpSURpNnNxN3BSMlYwdGxoZExWZU1hTU5qNHlHOUo0ZW5vOTZtV1g2NTNMVE42cGIxREhCVU1wUzZNQmhZNTQrOWtjdHR2ZXFUVU9uUmZaWUhTMWI0V1FBOExXTTN5ZVp6bnNDNDlWb2NSVytmeVd1cXA1eEZJSW9wSEFNTG5Od2ZuSzZYRHo0ZFkwcHRjMTN0NmxjazdKUFRWdnFycHBPOVVsREY0MmQwc0JEZUlET0NTZWEwYWpSbW9hYW5rbm10eGJIRTB2ZThheERnQVpKNXI5c3VsYnBkVFdOZ2ZIVHZwSEJzckpuT2FjNzdZQTdGdDZKZTUvN2JZOXppRGE1dVova3V4T2NvT2NzY2s5VTJxN3BMZS9RcnE2czZta05OV3lub0k3MXFPU0ZrY204RVU3dzFwSDRpRHp6MEJXVE5VNmJpWUk0N25TTWFOZzFwd0I3Z3ZITHZYVkZkWHZrcUNRV2ZSc1owUnRHd2FCMFl3dElBa0VqT0J6VldYOE8vTVBueXpma3RrRk90ajE2NzJyVG1xNEhpaHFxUHk3R1dTd3VIRm4rSURjaGViVSttN3hWVkZUQlQwTWtqNlovaTVRQ1BOZCtaWExhNXpIQnpDUTRISUlPQ0ZXelZGUlVhSnJLbXFjNTAwczFPSFBkemVBSEFFOVp3Qjdsbmp3NU9Ganl4bGFkVmZUVU5xUmx0bGp1ZHBzTitrdU5JK0JzbElHdExpTnp4ZGhXZlJGZlUyL1RsM21vWTJTMVprakVVYmdTSEhCenk2aGtyZzAybTYycTA1TmUyVHdpbmk0dUpoYzdpT01kbU9sVTJqZEl2cnJPYWl2a3FhUVBlWFFlTElCYzB0d1NRUWRpcTg4c2F4emVTU2VxdlR0V201S3U5RHVhUXVHcGEyNDFJdmtEbzZjUmd4a3doZzRzOUI2ZHM5YXJsTDJ6UmROYTdsRFhVMVpNWklqeWthMDVCR0NQY3FoY1RpcFk1VHZIdCt5b3RqZGFoRVJheGtFUkVBUkVRR0VVc0xaWnBtUnRiTE1BSkhnYnV4bkdldkdWNDRJNjNSdDhtZ3I2WVN3enhPaGtBSkFsaWR6TFhkQjdsN1N1ZmVyUFIzdWdkU1ZzZkUzbXg0K3N3OVlLM09FNHBZWk5UVnhsdVlTamV4SU4wL1lMeFN3M0owTlE3eW1NT2MrR1FOUEVOamtIYk8yU3VuUTJTeVcya3FLSnB4NDRjTXJjZU00dk9EY09KRys3aHl4enoycUlxcWU3Nkh1aFljUzBzdWVFa2VaS01ZL0p3K2NoVUIxZHArWjNqM1NWa1QzNGM5bmlRN0R1Tmp6ZzU1ZVpqODF2NWNXV1NYSkp5ZzlxTUUxMU0wZWk3Q0h0SWlxSnkvRG1rVC9BRVphVHo1Wi9MOVZPNnF1OFZWSkpaTFRUaDBZbmEwdVlNOFpZT0JqV0FkSGZsTHpxQ292VTBkcHNNTXdwemhqQVI5SkpnY2oxRG4vQU9xMTBobytDeHhOcWFvTm11RGh1N21JdXh2OVZsS2I0ZExKbmJjdWkrb3E5RVo5SjJKOURwZGx2dWtUSG1SeGZKRWR3TWtIQjYrU28rWEpFWEZ5WkpaSk9VdXVwYWxRUkVXQklSRVFCRVJBRVJFQVJFUUdyY3JmUzNTaWtwSzJJU1F2NWc4d2VzSG9LOGx2R2g3cFJYZU9rbzRuVk1NN3NReWdiRHNkMUVlNWV5SXR2aHVNeWNOZkxxbjBNWlJVaWYwcnBhazA5VGNXMDFZOGZTVFkvd0NyZW9kNm9FUmErVEpMSkp5bTdiSlNyWUlpTEFrSWlJQWlJZ0NJaUFJaUlBaUlnQ0lpQUlpSUFpSWdDSWlBSWlJRC85az0iLAogICAgICAic2l6ZXMiOiAiNTEyeDUxMiIsCiAgICAgICJ0eXBlIjogImltYWdlL2pwZWciCiAgICB9CiAgXQp9">
+<link rel="apple-touch-icon" href="data:image/jpeg;base64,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">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif; background: #f5f5f5; color: #111; -webkit-tap-highlight-color: transparent; }
+  .app-header { display: flex; align-items: center; gap: 12px; padding: 16px; background: #000; }
+  .app-logo { width: 48px; height: 48px; border-radius: 10px; object-fit: cover; flex-shrink: 0; }
+  .app-title { font-size: 18px; font-weight: 600; color: #fff; line-height: 1.2; }
+  .app-subtitle { font-size: 12px; color: #aaa; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 12px 16px; background: #fff; border-bottom: 1px solid #e0e0e0; }
+  .stat { text-align: center; padding: 10px; border-radius: 10px; border: 1px solid #e0e0e0; }
+  .stat-value { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .stat-label { font-size: 11px; color: #888; margin-top: 2px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid #e0e0e0; background: #fff; position: sticky; top: 0; z-index: 10; }
+  .tab { flex: 1; padding: 12px 0; text-align: center; font-size: 14px; font-weight: 500; cursor: pointer; color: #888; border-bottom: 2px solid transparent; background: none; border-top: none; border-left: none; border-right: none; transition: all 0.15s ease; }
+  .tab.active { color: #000; border-bottom-color: #000; }
+  .section { display: none; padding: 12px 16px 80px; }
+  .section.active { display: block; }
+  .card { border: 1px solid #e0e0e0; border-radius: 12px; padding: 14px; margin-bottom: 10px; background: #fff; }
+  .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .card-title { font-weight: 600; font-size: 15px; }
+  .badge { font-size: 11px; padding: 3px 10px; border-radius: 6px; font-weight: 500; }
+  .badge-available { background: #e6f4ea; color: #137333; }
+  .badge-rented { background: #e8f0fe; color: #1967d2; }
+  .badge-maintenance { background: #fce8e6; color: #c5221f; }
+  .meta { font-size: 13px; color: #666; margin-top: 4px; }
+  .progress-bar { height: 6px; border-radius: 3px; background: #e8e8e8; margin-top: 6px; overflow: hidden; }
+  .progress-fill { height: 100%; border-radius: 3px; transition: width 0.3s ease; }
+  .btn { padding: 10px 16px; border-radius: 8px; border: 1px solid #ddd; background: #fff; font-size: 13px; font-weight: 500; cursor: pointer; color: #111; transition: all 0.15s ease; }
+  .btn:hover { background: #f0f0f0; }
+  .btn-primary { background: #000; color: #fff; border-color: #000; }
+  .btn-danger { color: #c5221f; border-color: #c5221f; }
+  .form-group { margin-bottom: 14px; }
+  .form-label { display: block; font-size: 13px; color: #666; margin-bottom: 4px; font-weight: 500; }
+  .form-input { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #ddd; background: #fff; color: #111; font-size: 15px; -webkit-appearance: none; }
+  .form-input:focus { outline: none; border-color: #000; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .empty-state { text-align: center; padding: 40px 16px; color: #aaa; font-size: 14px; }
+  .row-actions { opacity: 0; transition: opacity 0.15s ease; }
+  .card:hover .row-actions, .card:focus-within .row-actions { opacity: 1; }
+  .modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: none; align-items: flex-end; justify-content: center; z-index: 100; }
+  .modal-overlay.active { display: flex; }
+  .modal { background: #fff; border-radius: 16px 16px 0 0; padding: 20px; width: 100%; max-width: 480px; max-height: 85vh; overflow-y: auto; animation: slideUp 0.2s ease; }
+  @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+  .modal-header { font-size: 18px; font-weight: 600; margin-bottom: 16px; }
+  .modal-footer { display: flex; gap: 8px; justify-content: flex-end; margin-top: 20px; }
+  .fab { position: fixed; bottom: 20px; right: 20px; width: 56px; height: 56px; border-radius: 50%; background: #000; color: #fff; border: none; font-size: 28px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,0.3); cursor: pointer; z-index: 50; }
+  .fab:active { transform: scale(0.95); }
+  .install-banner { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: #000; color: #fff; padding: 12px 16px; z-index: 200; align-items: center; justify-content: space-between; }
+  .install-banner.show { display: flex; }
+  .install-btn { background: #ffeb3b; color: #000; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<div class="install-banner" id="install-banner">
+  <span>📲 Instala MotoRent Pro en tu teléfono</span>
+  <button class="install-btn" id="install-btn">Instalar</button>
+</div>
+
+<div class="app-header">
+  <img class="app-logo" src="data:image/jpeg;base64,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" alt="Logo">
+  <div>
+    <div class="app-title">MotoRent Pro</div>
+    <div class="app-subtitle">Gestión de flota y mantenimiento</div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="stat-value" id="stat-motos">0</div><div class="stat-label">Motos</div></div>
+  <div class="stat"><div class="stat-value" id="stat-rentas">0</div><div class="stat-label">Rentas</div></div>
+  <div class="stat"><div class="stat-value" id="stat-mant">0</div><div class="stat-label">Alertas</div></div>
+</div>
+
+<div class="tabs">
+  <button class="tab active" onclick="switchTab('motos')">Motos</button>
+  <button class="tab" onclick="switchTab('rentas')">Rentas</button>
+  <button class="tab" onclick="switchTab('mantenimiento')">Mantenimiento</button>
+</div>
+
+<div id="motos" class="section active">
+  <div id="motos-list"></div>
+</div>
+<div id="rentas" class="section">
+  <div id="rentas-list"></div>
+</div>
+<div id="mantenimiento" class="section">
+  <div id="mantenimiento-list"></div>
+</div>
+
+<button class="fab" id="fab" onclick="fabAction()">+</button>
+
+<div class="modal-overlay" id="modal-overlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modal-content"></div>
+</div>
+
+<script>
+(function(){
+  let motos = JSON.parse(localStorage.getItem('mrp_motos')) || [
+    {id:1, marca:'Honda', modelo:'CB500X', año:2022, placa:'ABC-123', km:12500, estado:'disponible', ultimoServicio:'2026-05-10'},
+    {id:2, marca:'Yamaha', modelo:'MT-07', año:2023, placa:'DEF-456', km:8900, estado:'rentada', ultimoServicio:'2026-04-22'},
+    {id:3, marca:'Kawasaki', modelo:'Ninja 400', año:2021, placa:'GHI-789', km:22100, estado:'mantenimiento', ultimoServicio:'2026-03-15'},
+    {id:4, marca:'BMW', modelo:'G310GS', año:2023, placa:'JKL-012', km:5600, estado:'disponible', ultimoServicio:'2026-06-01'}
+  ];
+  let rentas = JSON.parse(localStorage.getItem('mrp_rentas')) || [
+    {id:1, motoId:2, cliente:'Carlos Mendez', telefono:'555-0101', inicio:'2026-07-20', fin:'2026-07-27', precio:3500, deposito:1000, estado:'activa'},
+    {id:2, motoId:1, cliente:'Ana Torres', telefono:'555-0202', inicio:'2026-07-25', fin:'2026-07-28', precio:1800, deposito:500, estado:'pendiente'}
+  ];
+  let mantenimientos = JSON.parse(localStorage.getItem('mrp_mant')) || [
+    {id:1, motoId:1, tipo:'Cambio de aceite', intervaloKm:5000, ultimoKm:8000, intervaloDias:90, ultimaFecha:'2026-05-10', estado:'ok'},
+    {id:2, motoId:2, tipo:'Revisión general', intervaloKm:10000, ultimoKm:0, intervaloDias:180, ultimaFecha:'2026-04-22', estado:'ok'},
+    {id:3, motoId:3, tipo:'Cambio de cadena', intervaloKm:15000, ultimoKm:18000, intervaloDias:365, ultimaFecha:'2026-03-15', estado:'urgente'},
+    {id:4, motoId:4, tipo:'Frenos', intervaloKm:8000, ultimoKm:0, intervaloDias:120, ultimaFecha:'2026-06-01', estado:'ok'}
+  ];
+
+  function saveAll(){
+    localStorage.setItem('mrp_motos', JSON.stringify(motos));
+    localStorage.setItem('mrp_rentas', JSON.stringify(rentas));
+    localStorage.setItem('mrp_mant', JSON.stringify(mantenimientos));
+  }
+
+  let currentTab = 'motos';
+  let editingId = null;
+  let editingType = null;
+
+  function switchTab(tab){
+    currentTab = tab;
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    event.target.classList.add('active');
+    document.getElementById(tab).classList.add('active');
+    render();
+  }
+  window.switchTab = switchTab;
+
+  function getMotoName(id){
+    const m = motos.find(x => x.id === id);
+    return m ? m.marca + ' ' + m.modelo : 'Desconocida';
+  }
+
+  function getBadgeClass(estado){
+    return estado === 'disponible' ? 'badge-available' : estado === 'rentada' ? 'badge-rented' : 'badge-maintenance';
+  }
+
+  function formatMoney(n){
+    return '$' + n.toLocaleString('es-MX');
+  }
+
+  function daysSince(dateStr){
+    const d = new Date(dateStr);
+    const now = new Date();
+    return Math.floor((now - d) / (1000*60*60*24));
+  }
+
+  function daysUntil(dateStr, days){
+    const d = new Date(dateStr);
+    d.setDate(d.getDate() + days);
+    const now = new Date();
+    return Math.floor((d - now) / (1000*60*60*24));
+  }
+
+  function render(){
+    document.getElementById('stat-motos').textContent = motos.length;
+    document.getElementById('stat-rentas').textContent = rentas.filter(r => r.estado === 'activa').length;
+    document.getElementById('stat-mant').textContent = mantenimientos.filter(m => m.estado === 'urgente').length;
+
+    const motosEl = document.getElementById('motos-list');
+    if (!motos.length){
+      motosEl.innerHTML = '<div class="empty-state">No hay motos registradas</div>';
+    } else {
+      motosEl.innerHTML = motos.map(m => `
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">${m.marca} ${m.modelo}</div>
+              <div class="meta">${m.año} · ${m.placa} · ${m.km.toLocaleString()} km</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span class="badge ${getBadgeClass(m.estado)}">${m.estado}</span>
+              <div class="row-actions">
+                <button class="btn" style="padding:4px 8px; font-size:12px;" onclick="editMoto(${m.id})">Editar</button>
+                <button class="btn btn-danger" style="padding:4px 8px; font-size:12px;" onclick="deleteMoto(${m.id})">Eliminar</button>
+              </div>
+            </div>
+          </div>
+          <div class="meta">Último servicio: ${m.ultimoServicio}</div>
+        </div>
+      `).join('');
+    }
+
+    const rentasEl = document.getElementById('rentas-list');
+    if (!rentas.length){
+      rentasEl.innerHTML = '<div class="empty-state">No hay rentas registradas</div>';
+    } else {
+      rentasEl.innerHTML = rentas.map(r => `
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">${getMotoName(r.motoId)}</div>
+              <div class="meta">${r.cliente} · ${r.telefono}</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span class="badge ${r.estado === 'activa' ? 'badge-rented' : 'badge-available'}">${r.estado}</span>
+              <div class="row-actions">
+                <button class="btn" style="padding:4px 8px; font-size:12px;" onclick="editRenta(${r.id})">Editar</button>
+                <button class="btn btn-danger" style="padding:4px 8px; font-size:12px;" onclick="deleteRenta(${r.id})">Eliminar</button>
+              </div>
+            </div>
+          </div>
+          <div class="meta">${r.inicio} → ${r.fin} · ${formatMoney(r.precio)} · Depósito: ${formatMoney(r.deposito)}</div>
+        </div>
+      `).join('');
+    }
+
+    const mantEl = document.getElementById('mantenimiento-list');
+    if (!mantenimientos.length){
+      mantEl.innerHTML = '<div class="empty-state">No hay servicios registrados</div>';
+    } else {
+      mantEl.innerHTML = mantenimientos.map(m => {
+        const moto = motos.find(x => x.id === m.motoId);
+        const kmUsados = moto ? (moto.km - m.ultimoKm) : 0;
+        const kmRestantes = Math.max(0, m.intervaloKm - kmUsados);
+        const kmPct = Math.min(100, (kmUsados / m.intervaloKm) * 100);
+        const diasRestantes = daysUntil(m.ultimaFecha, m.intervaloDias);
+        const diasPct = Math.min(100, ((m.intervaloDias - diasRestantes) / m.intervaloDias) * 100);
+        const isUrgent = m.estado === 'urgente';
+        return `
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">${m.tipo}</div>
+              <div class="meta">${getMotoName(m.motoId)} · ${m.intervaloKm.toLocaleString()} km / ${m.intervaloDias} días</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span class="badge ${isUrgent ? 'badge-maintenance' : 'badge-available'}">${isUrgent ? 'Urgente' : 'OK'}</span>
+              <div class="row-actions">
+                <button class="btn" style="padding:4px 8px; font-size:12px;" onclick="editMant(${m.id})">Editar</button>
+                <button class="btn btn-danger" style="padding:4px 8px; font-size:12px;" onclick="deleteMant(${m.id})">Eliminar</button>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:8px;">
+            <div style="display:flex; justify-content:space-between; font-size:12px; color:#666;">
+              <span>Kilometraje: ${kmUsados.toLocaleString()} / ${m.intervaloKm.toLocaleString()} km</span>
+              <span>${kmRestantes.toLocaleString()} km rest.</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:${kmPct}%; background:${kmPct > 80 ? '#f9ab00' : '#137333'}"></div></div>
+          </div>
+          <div style="margin-top:6px;">
+            <div style="display:flex; justify-content:space-between; font-size:12px; color:#666;">
+              <span>Tiempo: ${daysSince(m.ultimaFecha)} días transcurridos</span>
+              <span>${diasRestantes > 0 ? diasRestantes + ' días rest.' : 'Vencido'}</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:${diasPct}%; background:${diasPct > 80 ? '#f9ab00' : '#137333'}"></div></div>
+          </div>
+        </div>
+      `}).join('');
+    }
+  }
+
+  window.fabAction = function(){
+    openModal(currentTab === 'motos' ? 'moto' : currentTab === 'rentas' ? 'renta' : 'mantenimiento');
+  };
+
+  window.openModal = function(type, id){
+    editingId = id || null;
+    editingType = type;
+    document.getElementById('modal-overlay').classList.add('active');
+    const content = document.getElementById('modal-content');
+
+    if (type === 'moto') {
+      const m = id ? motos.find(x => x.id === id) : {};
+      content.innerHTML = `
+        <div class="modal-header">${id ? 'Editar' : 'Agregar'} moto</div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Marca</label><input class="form-input" id="m-marca" value="${m.marca||''}"></div>
+          <div class="form-group"><label class="form-label">Modelo</label><input class="form-input" id="m-modelo" value="${m.modelo||''}"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Año</label><input class="form-input" id="m-año" type="number" value="${m.año||''}"></div>
+          <div class="form-group"><label class="form-label">Placa</label><input class="form-input" id="m-placa" value="${m.placa||''}"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Kilometraje</label><input class="form-input" id="m-km" type="number" value="${m.km||''}"></div>
+          <div class="form-group"><label class="form-label">Estado</label>
+            <select class="form-input" id="m-estado">
+              <option value="disponible" ${m.estado==='disponible'?'selected':''}>Disponible</option>
+              <option value="rentada" ${m.estado==='rentada'?'selected':''}>Rentada</option>
+              <option value="mantenimiento" ${m.estado==='mantenimiento'?'selected':''}>Mantenimiento</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group"><label class="form-label">Último servicio</label><input class="form-input" id="m-ultimo" type="date" value="${m.ultimoServicio||''}"></div>
+        <div class="modal-footer">
+          <button class="btn" onclick="closeModal()">Cancelar</button>
+          <button class="btn btn-primary" onclick="saveMoto()">Guardar</button>
+        </div>
+      `;
+    } else if (type === 'renta') {
+      const r = id ? rentas.find(x => x.id === id) : {};
+      const motoOpts = motos.filter(m=>m.estado!=='mantenimiento').map(m => `<option value="${m.id}" ${r.motoId===m.id?'selected':''}>${m.marca} ${m.modelo}</option>`).join('');
+      content.innerHTML = `
+        <div class="modal-header">${id ? 'Editar' : 'Nueva'} renta</div>
+        <div class="form-group"><label class="form-label">Moto</label><select class="form-input" id="r-moto">${motoOpts}</select></div>
+        <div class="form-group"><label class="form-label">Cliente</label><input class="form-input" id="r-cliente" value="${r.cliente||''}"></div>
+        <div class="form-group"><label class="form-label">Teléfono</label><input class="form-input" id="r-telefono" value="${r.telefono||''}"></div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Inicio</label><input class="form-input" id="r-inicio" type="date" value="${r.inicio||''}"></div>
+          <div class="form-group"><label class="form-label">Fin</label><input class="form-input" id="r-fin" type="date" value="${r.fin||''}"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Precio ($)</label><input class="form-input" id="r-precio" type="number" value="${r.precio||''}"></div>
+          <div class="form-group"><label class="form-label">Depósito ($)</label><input class="form-input" id="r-deposito" type="number" value="${r.deposito||''}"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Estado</label>
+          <select class="form-input" id="r-estado">
+            <option value="activa" ${r.estado==='activa'?'selected':''}>Activa</option>
+            <option value="pendiente" ${r.estado==='pendiente'?'selected':''}>Pendiente</option>
+            <option value="completada" ${r.estado==='completada'?'selected':''}>Completada</option>
+          </select>
+        </div>
+        <div class="modal-footer">
+          <button class="btn" onclick="closeModal()">Cancelar</button>
+          <button class="btn btn-primary" onclick="saveRenta()">Guardar</button>
+        </div>
+      `;
+    } else if (type === 'mantenimiento') {
+      const m = id ? mantenimientos.find(x => x.id === id) : {};
+      const motoOpts = motos.map(x => `<option value="${x.id}" ${m.motoId===x.id?'selected':''}>${x.marca} ${x.modelo}</option>`).join('');
+      content.innerHTML = `
+        <div class="modal-header">${id ? 'Editar' : 'Nuevo'} servicio</div>
+        <div class="form-group"><label class="form-label">Moto</label><select class="form-input" id="mt-moto">${motoOpts}</select></div>
+        <div class="form-group"><label class="form-label">Tipo de servicio</label><input class="form-input" id="mt-tipo" value="${m.tipo||''}" placeholder="ej. Cambio de aceite"></div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Intervalo km</label><input class="form-input" id="mt-ikm" type="number" value="${m.intervaloKm||''}"></div>
+          <div class="form-group"><label class="form-label">Intervalo días</label><input class="form-input" id="mt-idias" type="number" value="${m.intervaloDias||''}"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Último km</label><input class="form-input" id="mt-ukm" type="number" value="${m.ultimoKm||''}"></div>
+          <div class="form-group"><label class="form-label">Última fecha</label><input class="form-input" id="mt-ufecha" type="date" value="${m.ultimaFecha||''}"></div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn" onclick="closeModal()">Cancelar</button>
+          <button class="btn btn-primary" onclick="saveMant()">Guardar</button>
+        </div>
+      `;
+    }
+  };
+
+  window.closeModal = function(){
+    document.getElementById('modal-overlay').classList.remove('active');
+    editingId = null;
+  };
+
+  window.saveMoto = function(){
+    const data = {
+      id: editingId || Date.now(),
+      marca: document.getElementById('m-marca').value,
+      modelo: document.getElementById('m-modelo').value,
+      año: parseInt(document.getElementById('m-año').value) || 0,
+      placa: document.getElementById('m-placa').value,
+      km: parseInt(document.getElementById('m-km').value) || 0,
+      estado: document.getElementById('m-estado').value,
+      ultimoServicio: document.getElementById('m-ultimo').value
+    };
+    if (editingId) {
+      const idx = motos.findIndex(x => x.id === editingId);
+      if (idx >= 0) motos[idx] = data;
+    } else {
+      motos.push(data);
+    }
+    saveAll(); closeModal(); render();
+  };
+
+  window.saveRenta = function(){
+    const data = {
+      id: editingId || Date.now(),
+      motoId: parseInt(document.getElementById('r-moto').value),
+      cliente: document.getElementById('r-cliente').value,
+      telefono: document.getElementById('r-telefono').value,
+      inicio: document.getElementById('r-inicio').value,
+      fin: document.getElementById('r-fin').value,
+      precio: parseInt(document.getElementById('r-precio').value) || 0,
+      deposito: parseInt(document.getElementById('r-deposito').value) || 0,
+      estado: document.getElementById('r-estado').value
+    };
+    if (editingId) {
+      const idx = rentas.findIndex(x => x.id === editingId);
+      if (idx >= 0) rentas[idx] = data;
+    } else {
+      rentas.push(data);
+      const moto = motos.find(m => m.id === data.motoId);
+      if (moto) { moto.estado = 'rentada'; }
+    }
+    saveAll(); closeModal(); render();
+  };
+
+  window.saveMant = function(){
+    const data = {
+      id: editingId || Date.now(),
+      motoId: parseInt(document.getElementById('mt-moto').value),
+      tipo: document.getElementById('mt-tipo').value,
+      intervaloKm: parseInt(document.getElementById('mt-ikm').value) || 0,
+      intervaloDias: parseInt(document.getElementById('mt-idias').value) || 0,
+      ultimoKm: parseInt(document.getElementById('mt-ukm').value) || 0,
+      ultimaFecha: document.getElementById('mt-ufecha').value,
+      estado: 'ok'
+    };
+    if (editingId) {
+      const idx = mantenimientos.findIndex(x => x.id === editingId);
+      if (idx >= 0) mantenimientos[idx] = data;
+    } else {
+      mantenimientos.push(data);
+    }
+    saveAll(); closeModal(); render();
+  };
+
+  window.editMoto = function(id) { openModal('moto', id); };
+  window.deleteMoto = function(id) { if(confirm('¿Eliminar esta moto?')) { motos = motos.filter(x => x.id !== id); saveAll(); render(); } };
+  window.editRenta = function(id) { openModal('renta', id); };
+  window.deleteRenta = function(id) { if(confirm('¿Eliminar esta renta?')) { rentas = rentas.filter(x => x.id !== id); saveAll(); render(); } };
+  window.editMant = function(id) { openModal('mantenimiento', id); };
+  window.deleteMant = function(id) { if(confirm('¿Eliminar este servicio?')) { mantenimientos = mantenimientos.filter(x => x.id !== id); saveAll(); render(); } };
+
+  // Install prompt
+  let deferredPrompt;
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    document.getElementById('install-banner').classList.add('show');
+  });
+  document.getElementById('install-btn').addEventListener('click', async () => {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      if (outcome === 'accepted') {
+        document.getElementById('install-banner').classList.remove('show');
+      }
+      deferredPrompt = null;
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
